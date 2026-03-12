@@ -1,4 +1,4 @@
-## Hi, I'm S M SHIVAMANI
+## Hi there 👋 I'm SHIVAMANI
 My Personal repositor
 I am an aspiring Data Analyst currently working as a Deputy Manager, transitioning into the field of data analytics and business intelligence. I specialize in transforming raw data into actionable insights through data analysis, dashboard development, and data visualization.
 
